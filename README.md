@@ -17,4 +17,3 @@ I build applications that turn video, sensor readings and transaction data into 
 **Machine learning**  
 **Computer vision**  
 **Natural language processing (NLP)**  
-**Applications**
