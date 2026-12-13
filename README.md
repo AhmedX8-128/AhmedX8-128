@@ -14,7 +14,7 @@ I build applications that turn video, sensor readings and transaction data into 
 
 ## Technical background
 
-**Machine learning** · Python, scikit-learn, PyTorch, XGBoost  
-**Computer vision** · OpenCV, YOLO, object tracking  
-**Language** · Natural language processing (NLP), structured text generation with Gemini  
-**Applications** · Flask, FastAPI, Streamlit, Docker
+**Machine learning**  
+**Computer vision**  
+**Natural language processing (NLP)**  
+**Applications**
