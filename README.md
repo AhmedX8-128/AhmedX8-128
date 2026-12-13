@@ -1,6 +1,6 @@
 # AI Engineering
 
-I build Python applications that turn video, sensor readings and transaction data into information people can review.
+I build applications that turn video, sensor readings and transaction data into information people can review.
 
 ## Selected projects
 
